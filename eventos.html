@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">⛪ <span>Portal Comunitário</span></div>
+    <a href="index.html" class="voltar">← Voltar para o início</a>
+  </header>
+
+  <main class="pagina">
+    <section class="titulo-pagina">
+      <h1>Eventos da Comunidade</h1>
+      <div class="linha"></div>
+    </section>
+
+    <form id="formEvento" class="painel form-admin">
+      <h2>Adicionar Evento</h2>
+
+      <label>Nome do evento</label>
+      <input type="text" id="nomeEvento" placeholder="Ex: Festa Junina" required>
+
+      <label>Data do evento</label>
+      <input type="text" id="dataEvento" placeholder="Ex: 10/06/2026" required>
+
+      <button type="submit" class="btn-principal">Adicionar</button>
+    </form>
+
+    <section id="lista-eventos" class="lista-eventos"></section>
+  </main>
+
+  <script src="eventos.js"></script>
+</body>
+</html>

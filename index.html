@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Comunitário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">⛪ <span>Portal Comunitário</span></div>
+    <button id="btnAdmin" class="btn-admin">Admin 🔒</button>
+  </header>
+
+  <main class="pagina">
+    <section class="hero">
+      <h1>Bem-vindo ao Portal Comunitário</h1>
+      <p>Aqui você encontra informações sobre eventos, doações e catequese.</p>
+    </section>
+
+    <section class="resumo">
+      <div class="icone dinheiro">💲</div>
+      <div>
+        <h2>Total Arrecadado</h2>
+        <p id="total">R$ 0,00</p>
+      </div>
+    </section>
+
+    <section class="cards-home">
+      <a href="eventos.html" class="card-link">
+        <div class="card">
+          <div class="icone azul">📅</div>
+          <h2>Eventos</h2>
+          <p>Veja os eventos da comunidade</p>
+          <span class="btn-card azul-btn">Acessar</span>
+        </div>
+      </a>
+
+      <a href="doacoes.html" class="card-link">
+        <div class="card">
+          <div class="icone vermelho">❤</div>
+          <h2 class="texto-vermelho">Doações</h2>
+          <p>Acompanhe as arrecadações</p>
+          <span class="btn-card vermelho-btn">Acessar</span>
+        </div>
+      </a>
+
+      <a href="catequese.html" class="card-link">
+        <div class="card">
+          <div class="icone roxo">👥</div>
+          <h2 class="texto-roxo">Catequese</h2>
+          <p>Cadastre crianças para participação</p>
+          <span class="btn-card roxo-btn">Acessar</span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

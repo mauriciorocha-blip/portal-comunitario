@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doações</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">⛪ <span>Portal Comunitário</span></div>
+    <a href="index.html" class="voltar">← Voltar</a>
+  </header>
+
+  <main class="pagina">
+    <section class="titulo-pagina">
+      <h1>Doações da Comunidade</h1>
+      <div class="linha"></div>
+    </section>
+
+    <section class="resumo">
+      <div class="icone dinheiro">💲</div>
+      <div>
+        <h2>Total Arrecadado</h2>
+        <p id="totalDoacoes">R$ 0,00</p>
+      </div>
+    </section>
+
+    <form id="formDoacao" class="painel form-admin">
+      <h2>Adicionar Doação</h2>
+
+      <label>Nome do doador</label>
+      <input type="text" id="nomeDoador" placeholder="Ex: Ana Silva" required>
+
+      <label>Tipo de doação</label>
+      <input type="text" id="tipoDoacao" placeholder="Ex: Dinheiro, alimentos, roupas" required>
+
+      <label>Valor estimado</label>
+      <input type="number" id="valorDoacao" placeholder="Ex: 50" required>
+
+      <button type="submit" class="btn-principal">Adicionar</button>
+    </form>
+
+    <section id="lista-doacoes" class="lista-eventos"></section>
+  </main>
+
+  <script src="doacoes.js"></script>
+</body>
+</html>

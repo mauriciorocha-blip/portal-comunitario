@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catequese</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">⛪ <span>Portal Comunitário</span></div>
+    <a href="index.html" class="voltar">← Voltar</a>
+  </header>
+
+  <main class="pagina">
+    <section class="titulo-pagina">
+      <h1>Cadastro de Catequese</h1>
+      <div class="linha"></div>
+    </section>
+
+    <section class="area-catequese">
+      <form id="formCatequese" class="painel">
+        <label>Nome da criança</label>
+        <input type="text" id="nome" placeholder="Digite o nome da criança" required>
+
+        <label>Responsável</label>
+        <input type="text" id="responsavel" placeholder="Digite o nome do responsável" required>
+
+        <label>Contato</label>
+        <input type="text" id="contato" placeholder="Digite um telefone para contato" required>
+
+        <button type="submit" class="btn-principal">Cadastrar</button>
+      </form>
+
+      <section class="painel">
+        <h2>Crianças Cadastradas</h2>
+        <div id="lista" class="lista-inscritos"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="catequese.js"></script>
+</body>
+</html>
